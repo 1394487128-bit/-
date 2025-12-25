@@ -1,0 +1,7 @@
+{
+  "name": "Radiant Christmas Tree",
+  "description": "An interactive 3D Christmas tree visualization controlled by hand gestures using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
